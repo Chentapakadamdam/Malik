@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Moss — Handmade Gift Studio",
+  "description": "Small-batch handmade gifts crafted in Vermont: wheel-thrown ceramics, botanical soy candles, handwoven linens, cotton stationery, and curated keepsake gift boxes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
